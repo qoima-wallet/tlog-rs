@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "tlog-rs: a single-node append-only Merkle transparency log"
+authors:
+  - given-names: Magzhan
+    family-names: Amandykov
+    alias: amandykovxd
+    orcid: "https://orcid.org/0009-0000-2497-1993"
+repository-code: "https://github.com/qoima-wallet/tlog-rs"
+url: "https://github.com/qoima-wallet/tlog-rs"
+abstract: >-
+  A single-node append-only Merkle transparency log in Rust with RFC 6962 and
+  RFC 9162 inclusion and consistency proofs, C2SP signed checkpoints and
+  witness cosignatures, and crash-safe storage.
+keywords:
+  - transparency log
+  - merkle tree
+  - rfc 6962
+  - rfc 9162
+  - c2sp
+  - signed checkpoints
+  - witness cosignatures
+  - rust
+license:
+  - MIT
+  - Apache-2.0
