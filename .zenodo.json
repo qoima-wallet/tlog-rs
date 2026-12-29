@@ -1,0 +1,23 @@
+{
+  "upload_type": "software",
+  "title": "tlog-rs: a single-node append-only Merkle transparency log",
+  "creators": [
+    {
+      "name": "Amandykov, Magzhan",
+      "orcid": "0009-0000-2497-1993"
+    }
+  ],
+  "description": "A single-node append-only Merkle transparency log in Rust with RFC 6962 and RFC 9162 inclusion and consistency proofs, C2SP signed checkpoints and witness cosignatures, and crash-safe storage.",
+  "keywords": [
+    "transparency log",
+    "merkle tree",
+    "rfc 6962",
+    "rfc 9162",
+    "c2sp",
+    "signed checkpoints",
+    "witness cosignatures",
+    "rust"
+  ],
+  "license": "apache-2.0",
+  "notes": "Licensed under either of the MIT license or the Apache License 2.0, at your option."
+}
